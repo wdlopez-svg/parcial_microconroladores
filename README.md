@@ -1,6 +1,6 @@
 # Sistema de detección de vehículos a escala con YOLOv8 y microcontroladores usando WiFi, MQTT, interrupciones y tareas Programadas
 
-Este proyecto fue desarrollado para la materia de microcontroladores y combina técnicas avanzadas de visión artificial mediante YOLOv8 con un sistema embebido basado en un microcontrolador (ESP32 o ESP8266). El objetivo principal es crear un sistema capaz de detectar vehículos a escala en tiempo real y enviar los eventos detectados al microcontrolador a través de MQTT, donde serán procesados mediante tareas programadas e interrupciones de hardware
+Este proyecto fue desarrollado para la materia de microcontroladores y combina técnicas avanzadas de visión artificial mediante YOLOv8 con un sistema embebido basado en un microcontrolador (ESP32). El objetivo principal es crear un sistema capaz de detectar vehículos a escala en tiempo real y enviar los eventos detectados al microcontrolador a través de MQTT, donde serán procesados mediante tareas programadas e interrupciones de hardware
 ---
 
 # 📌 1. Objetivo General
